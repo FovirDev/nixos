@@ -1,14 +1,14 @@
 {
-	"data": "ENC[AES256_GCM,data:A04W0Rne2UTztxN3gS2PA/PPZpS9phJwdkGYXpnn6Ez592V3ihsP0Tt6wV0q+fSKM4Vw4bJaBv2yOU9xhXr7QarL7sCSri6SE/bPXmG5bTcaZuRHSDqWmm+gronuRLAjJG6acwa3GF71wHnOJ37omse87BPgfTd2GnOkgB+xlH4U3BI=,iv:ppneceFbHXRZYd32n2MNfd9wgPXcetu+ikcxha81IRA=,tag:JH7K/x+Bfn0Z+LPfAzRNnA==,type:str]",
+	"data": "ENC[AES256_GCM,data:IWDA+iWOEE2yD4in1yBclP706rRB7ipVcFxApND6rJ0qdIZo8sGPNHiDGrRwUUR/nd0hfF1K1qPabOtDIjdhcH0v37X7wsMlY4oMo30tQIyxWCvW1hXQ1YXyxrJ/7n+IoGCZxEyPJLyOd3nNxgYEIvD0bezcjzKq+oBRhSVBH0WrsbM=,iv:B90OLr+9WAJVvIm6tw+odWF5W5PPEC1zFVZ4LQSCEK8=,tag:nJTmrjmM7RoqxxLx+7uWLA==,type:str]",
 	"sops": {
 		"age": [
 			{
-				"enc": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBqU2NkOVF3V25FNEhieXdI\nNnhYR2drRDZuaWN5N0U0TmRXSGREc2NoS1hrCm9zcnNhVEtTaFhMZ2tzWlNQZkR6\nRDQ5SHB2bnBZeFZERUllbFF2SjZuY0kKLS0tIE5yMDVKNjVxejYzYXN0Sjl2V2hh\nemVJbTJSRWFCRjlXN3FYMmwzU1hoeFkKO/L+Ffa/7xtQjfzovQUcjx0Z3p6Njc1t\nqNe8AFLmRppTwq0u28w447d+0qFAHNd8Foj/O8xHbFq6ipOHf+hZeA==\n-----END AGE ENCRYPTED FILE-----\n",
+				"enc": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBZd1VjRWxCVkI5OWx6NWtP\ncjM0bnNUMmZDR0JoVkt3bkFKdkk5S3R6cVJVCmFaT05oVnJqSzV1WlVuYUtndWhh\nU0pDZkdzZzhOT2lRTDdEQnRaOFU5eWsKLS0tIFAyWUhFWnV3dDBXVGY1bTVUK0to\nYWtHVnJhNU5UQ0RnYWFsWEFPSzFEMVEK3oGenOX9c1hIIInJPbllXG3+6nL995Wa\nHez2B3zY8Nj/1W6aJ9+8VeforImHXYYOC+oM/ZtjQcqvI0YmH/wydw==\n-----END AGE ENCRYPTED FILE-----\n",
 				"recipient": "age172xqa230e5vwzsdajc6ak235qvg448nf9g02xjp80w3vknsacd3qszzc87"
 			}
 		],
-		"lastmodified": "2026-11-19T09:40:33Z",
-		"mac": "ENC[AES256_GCM,data:mNtrlNzljzIusGKvtLD0ALvzE2BOxnpK2EF0l2Qcw9OxvJQHT1tOTiECaLvjpHgBqK6PmWXvgeXz7VPKr052ZLtIAIYkUU+jXV59N0WDJmkXzyQekybFBYlKQDqUsfjMOKevj1POU+5HGOgN9bBUhZyd0r0783bQKoFt9bZe4Ws=,iv:YXszjxuy/02cK7QNqVzE1JYNCmtoxpj89xq8cbzBDaI=,tag:cOyOCFSYoim9tZgMyJmpqg==,type:str]",
+		"lastmodified": "2026-11-29T11:40:56Z",
+		"mac": "ENC[AES256_GCM,data:tYs7hW7r32KalCxKutLxboGkNxjzF7x1Mx6uLyGyv2uB5Mj/I5zCu+R621RnlQfkxH+Fo3ATuWgEz8upSuvyXIQfxDtbjAupoUNYYgqrALoW1Az5z5luoUPQxdOZ7/FBHtj5bG1zPEOFB4A/fATMlfbZMeZ7N90zoteQPFjJ93w=,iv:DdJg01IE3PckV/jYXDKNdxWBEafG/wuEvGidYGUhC0I=,tag:lNWc+TalhzJ3U4EVxFrAWg==,type:str]",
 		"version": "3.13.3"
 	}
 }
