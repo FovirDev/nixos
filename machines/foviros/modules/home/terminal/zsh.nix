@@ -49,6 +49,7 @@ in
       ll = "eza -l --color=always --group-directories-first --icons=always"; # Long format.
       ls = "eza -alF --color=always --group --group-directories-first --icons=always"; # Preferred listing.
       lt = "eza -aT --color=always --group-directories-first --icons=always"; # Tree listing.
+      m = "make";
       mv = "mv --verbose";
       n = "nvim";
       o = "xdg-open"; # Open.
