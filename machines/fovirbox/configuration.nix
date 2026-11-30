@@ -1,12 +1,12 @@
 { lib, ... }:
 let
-  disk = "/dev/disk/by-path/virtio-pci-0000:00:07.0";
+  disk = "/dev/disk/by-path/pci-0000:0a:01.0-scsi-0:0:0:0";
 in
 {
   boot.kernelParams = [ "zfs.zfs_arc_max=1073741824" ];
   boot.loader.limine.biosDevice = lib.mkForce disk;
   disko.devices.disk.main.device = disk;
-  networking.hostId = "00000000";
+  networking.hostId = "8425e349";
   services.openssh.ports = import ./values/ssh-port.nix;
   users.users.root = import ./values/user-root.nix;
 
