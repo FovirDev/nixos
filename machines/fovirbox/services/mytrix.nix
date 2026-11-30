@@ -1,9 +1,9 @@
 { ... }: {
   virtualisation.oci-containers.containers."mytrix" = {
-    image = "fovir/mytrix:latest";
+    image = "ghcr.io/fovirdev/mytrix:latest";
 
     environment = import ../values/mytrix-env.nix;
-    pull = "always";
+    pull = "newer";
     volumes = [ "mytrix:/data" ];
   };
 }
