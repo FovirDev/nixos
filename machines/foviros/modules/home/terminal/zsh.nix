@@ -56,6 +56,9 @@ in
       open = "xdg-open"; # Open.
       rm = "rm -v";
       tmp = "cd $(mktemp -d)";
+      za = "zellij attach --create";
+      zd = "zellij delete-session";
+      zls = "zellij ls";
     };
 
     initContent = ''
