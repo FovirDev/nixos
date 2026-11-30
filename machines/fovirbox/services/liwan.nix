@@ -2,7 +2,7 @@
 let
   geoIP = pkgs.fetchurl {
     url = "https://downloads.ip66.dev/db/ip66.mmdb";
-    hash = "sha256-CRZK2UWCADwVvxAst9kzrjWvRnQQ3/ItvsiV4W17O94=";
+    hash = "sha256-bpFDHmwAwnDfyAuzVB3xy4wyaR5UsOAfn1aNZRoI3QU=";
   };
 in
 {
