@@ -134,6 +134,7 @@
         };
       };
       settings = {
+        "browser.tabs.insertAfterCurrent" = true;
         "browser.tabs.warnOnClose" = true;
         "browser.translations.automaticallyPopup" = false;
         "browser.uiCustomization.navBarWhenVerticalTabs" = ''
