@@ -4,7 +4,7 @@
 
     package = pkgs.unstable.opencode;
     enableMcpIntegration = true;
-    tui.theme = "system";
+    cli.theme = "system";
     settings = {
       autoupdate = true;
       plugin = [
