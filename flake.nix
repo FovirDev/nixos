@@ -10,7 +10,7 @@
     };
     home-manager = {
       inputs.nixpkgs.follows = "nixpkgs";
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
     };
     hermes-agent.url = "github:NousResearch/hermes-agent/v2026.8.19";
     hyprshell.url = "github:H3rmt/hyprshell?ref=hyprshell-release";
@@ -19,8 +19,8 @@
     nixpkgs-25-11.url = "github:nixos/nixpkgs/nixos-25.11";
     nixpkgs-stable-motrix-next.url = "github:nixos/nixpkgs/060078a0b883eb0f0e50103d589b85c97d81aa50";
     nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
-    nixvim.url = "github:nix-community/nixvim/nixos-26.05";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
+    nixvim.url = "github:nix-community/nixvim/nixos-26.11";
   };
 
   outputs =
