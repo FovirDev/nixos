@@ -1,5 +1,5 @@
 { ... }: {
-  plugins.lsp.servers.ltex = {
+  plugins.lsp.servers.ltex_plus = {
     enable = true;
 
     filetypes = [
