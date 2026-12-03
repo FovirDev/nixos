@@ -9,11 +9,17 @@
         ];
       };
       enable = true;
-      storage.settings = {
-        storage.driver = "zfs";
-        storage.graphroot = "/var/lib/containers/storage";
-        storage.runroot = "/run/containers/storage";
-        storage.options.zfs.fsname = "zroot/root";
+      storage = {
+        rootful.settings = {
+          storage.driver = "zfs";
+          storage.graphroot = "/var/lib/containers/storage";
+          storage.options.zfs.fsname = "zroot/root";
+        };
+        rootless.settings = {
+          storage.driver = "zfs";
+          storage.graphroot = "/var/lib/containers/storage";
+          storage.options.zfs.fsname = "zroot/root";
+        };
       };
     };
     oci-containers.backend = "podman";
