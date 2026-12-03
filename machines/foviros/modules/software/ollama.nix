@@ -7,10 +7,14 @@
   nixpkgs.config.allowUnfreePredicate =
     pkg:
     builtins.elem (lib.getName pkg) [
+      "cccl"
       "cuda_cccl"
+      "cuda_crt"
       "cuda_cudart"
       "cuda_nvcc"
+      "cuda_nvrtc"
       "libcublas"
+      "libnvvm"
       "nvidia-kernel-modules"
       "nvidia-settings"
       "nvidia-x11"
