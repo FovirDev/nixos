@@ -1,7 +1,7 @@
 { ... }: {
   virtualisation.oci-containers.containers."searxng" = {
     autoStart = true;
-    image = "searxng/searxng:latest";
+    image = "ghcr.io/searxng/searxng:latest";
     ports = [ "127.0.0.1:8888:8080" ];
     pull = "newer";
     volumes = [
