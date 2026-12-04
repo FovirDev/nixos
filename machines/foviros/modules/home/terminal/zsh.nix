@@ -58,8 +58,10 @@ in
       rm = "rm -v";
       tmp = "cd $(mktemp -d)";
       za = "zellij attach --create";
-      zd = "zellij delete-session";
+      zd = "zellij action detach";
       zls = "zellij ls";
+      zrm = "zellij kill-session";
+      zs = "zellij action switch-session";
     };
 
     initContent = ''
