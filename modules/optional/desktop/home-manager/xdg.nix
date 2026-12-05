@@ -30,9 +30,9 @@
           browser = [ "librewolf.desktop" ];
           filemanager = [ "nemo.desktop" ];
           image-viewer = [ "oculante.desktop" ];
-          libreoffice-calc = [ "libreoffice-calc.desktop" ];
-          libreoffice-presentation = [ "libreoffice-impress.desktop" ];
-          libreoffice-writer = [ "libreoffice-writer.desktop" ];
+          libreoffice-calc = [ "calc.desktop" ];
+          libreoffice-presentation = [ "impress.desktop" ];
+          libreoffice-writer = [ "writer.desktop" ];
           video-player = [ "mpv.desktop" ];
         in
         {
