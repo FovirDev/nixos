@@ -8,7 +8,7 @@
       "markdown"
       "tex"
     ];
-    settings = {
+    settings.ltex = {
       checkFrequency = "save";
       enabled = [
         "bibtex"
