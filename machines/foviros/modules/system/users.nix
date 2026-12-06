@@ -15,7 +15,7 @@
     users.fovir = {
       home = {
         homeDirectory = "/home/fovir";
-        stateVersion = "26.05";
+        stateVersion = "26.11";
         username = "fovir";
       };
       imports = [
