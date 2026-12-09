@@ -3,8 +3,8 @@
     host = {
       enable = true;
 
-      enableKvm = true;
-      addNetworkInterface = false;
+      enableKvm = false;
+      addNetworkInterface = true;
     };
     guest = {
       enable = true;
