@@ -12,6 +12,7 @@
       ../../modules/optional/kernels/xanmod.nix
       ../../modules/optional/virtualisation/podman.nix
       ../../modules/optional/virtualisation/qemu.nix
+      ../../modules/optional/virtualisation/virtualbox.nix
       ../../modules/shared
       ./values/hardware-configuration.nix
       inputs.home-manager.nixosModules.home-manager
