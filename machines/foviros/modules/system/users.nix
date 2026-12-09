@@ -27,15 +27,18 @@
     };
   };
 
-  users.users = {
-    fovir = {
-      extraGroups = import ../../values/user-fovir-extra-groups.nix;
-      hashedPassword = import ../../values/user-fovir-password.nix;
-      homeMode = "755";
-      ignoreShellProgramCheck = true;
-      isNormalUser = true;
-      shell = pkgs.zsh;
+  users = {
+    extraGroups.vboxusers.members = [ "fovir" ];
+    users = {
+      fovir = {
+        extraGroups = import ../../values/user-fovir-extra-groups.nix;
+        hashedPassword = import ../../values/user-fovir-password.nix;
+        homeMode = "755";
+        ignoreShellProgramCheck = true;
+        isNormalUser = true;
+        shell = pkgs.zsh;
+      };
+      root = import ../../values/user-root.nix;
     };
-    root = import ../../values/user-root.nix;
   };
 }
