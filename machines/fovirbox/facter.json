@@ -944,7 +944,7 @@
           "/dev/disk/by-id/scsi-0QEMU_QEMU_CD-ROM_drive-scsi1",
           "/dev/disk/by-label/cidata",
           "/dev/disk/by-path/pci-0000:0a:02.0-scsi-0:0:0:1",
-          "/dev/disk/by-uuid/2026-11-30-01-25-03-00",
+          "/dev/disk/by-uuid/2026-12-10-06-31-56-00",
           "/dev/sr0"
         ],
         "unix_device_name2": "/dev/sg1",
@@ -1111,7 +1111,7 @@
           "value": 132
         },
         "slot": {
-          "bus": 0,
+          "bus": 1,
           "number": 0
         },
         "base_class": {
@@ -1141,8 +1141,8 @@
         },
         "model": "QEMU HARDDISK",
         "sysfs_id": "/class/block/sda",
-        "sysfs_bus_id": "0:0:0:0",
-        "sysfs_device_link": "/devices/pci0000:00/0000:00:1e.0/0000:05:04.0/0000:0a:01.0/virtio3/host0/target0:0:0/0:0:0:0",
+        "sysfs_bus_id": "1:0:0:0",
+        "sysfs_device_link": "/devices/pci0000:00/0000:00:1e.0/0000:05:04.0/0000:0a:01.0/virtio3/host1/target1:0:0/1:0:0:0",
         "unix_device_name": "/dev/sda",
         "unix_device_number": {
           "type": 98,
@@ -1381,7 +1381,7 @@
       },
       {
         "index": 46,
-        "attached_to": 32,
+        "attached_to": 11,
         "class_list": [
           "usb",
           "hub"
@@ -1402,27 +1402,27 @@
         },
         "vendor": {
           "hex": "1d6b",
-          "name": "Linux 6.14.10 ehci_hcd",
+          "name": "Linux 6.14.10 uhci_hcd",
           "value": 7531
         },
         "device": {
-          "hex": "0002",
-          "name": "EHCI Host Controller",
-          "value": 2
+          "hex": "0001",
+          "name": "UHCI Host Controller",
+          "value": 1
         },
         "revision": {
           "hex": "0000",
           "name": "6.14",
           "value": 0
         },
-        "serial": "0000:00:1a.7",
-        "model": "Linux 6.14.10 ehci_hcd EHCI Host Controller",
-        "sysfs_id": "/devices/pci0000:00/0000:00:1a.7/usb3/3-0:1.0",
+        "serial": "0000:00:1a.1",
+        "model": "Linux 6.14.10 uhci_hcd UHCI Host Controller",
+        "sysfs_id": "/devices/pci0000:00/0000:00:1a.1/usb3/3-0:1.0",
         "sysfs_bus_id": "3-0:1.0",
         "resources": [
           {
             "type": "baud",
-            "speed": 480000000,
+            "speed": 12000000,
             "bits": 0,
             "stop_bits": 0,
             "parity": 0,
@@ -1464,7 +1464,7 @@
         "driver_modules": [
           "usbcore"
         ],
-        "module_alias": "usb:v1D6Bp0002d0614dc09dsc00dp00ic09isc00ip00in00"
+        "module_alias": "usb:v1D6Bp0001d0614dc09dsc00dp00ic09isc00ip00in00"
       },
       {
         "index": 47,
@@ -1555,7 +1555,7 @@
       },
       {
         "index": 48,
-        "attached_to": 11,
+        "attached_to": 33,
         "class_list": [
           "usb",
           "hub"
@@ -1576,27 +1576,27 @@
         },
         "vendor": {
           "hex": "1d6b",
-          "name": "Linux 6.14.10 uhci_hcd",
+          "name": "Linux 6.14.10 ehci_hcd",
           "value": 7531
         },
         "device": {
-          "hex": "0001",
-          "name": "UHCI Host Controller",
-          "value": 1
+          "hex": "0002",
+          "name": "EHCI Host Controller",
+          "value": 2
         },
         "revision": {
           "hex": "0000",
           "name": "6.14",
           "value": 0
         },
-        "serial": "0000:00:1a.1",
-        "model": "Linux 6.14.10 uhci_hcd UHCI Host Controller",
-        "sysfs_id": "/devices/pci0000:00/0000:00:1a.1/usb4/4-0:1.0",
+        "serial": "0000:00:1d.7",
+        "model": "Linux 6.14.10 ehci_hcd EHCI Host Controller",
+        "sysfs_id": "/devices/pci0000:00/0000:00:1d.7/usb4/4-0:1.0",
         "sysfs_bus_id": "4-0:1.0",
         "resources": [
           {
             "type": "baud",
-            "speed": 12000000,
+            "speed": 480000000,
             "bits": 0,
             "stop_bits": 0,
             "parity": 0,
@@ -1638,7 +1638,7 @@
         "driver_modules": [
           "usbcore"
         ],
-        "module_alias": "usb:v1D6Bp0001d0614dc09dsc00dp00ic09isc00ip00in00"
+        "module_alias": "usb:v1D6Bp0002d0614dc09dsc00dp00ic09isc00ip00in00"
       },
       {
         "index": 49,
@@ -1729,7 +1729,7 @@
       },
       {
         "index": 50,
-        "attached_to": 33,
+        "attached_to": 28,
         "class_list": [
           "usb",
           "hub"
@@ -1750,27 +1750,27 @@
         },
         "vendor": {
           "hex": "1d6b",
-          "name": "Linux 6.14.10 ehci_hcd",
+          "name": "Linux 6.14.10 uhci_hcd",
           "value": 7531
         },
         "device": {
-          "hex": "0002",
-          "name": "EHCI Host Controller",
-          "value": 2
+          "hex": "0001",
+          "name": "UHCI Host Controller",
+          "value": 1
         },
         "revision": {
           "hex": "0000",
           "name": "6.14",
           "value": 0
         },
-        "serial": "0000:00:1d.7",
-        "model": "Linux 6.14.10 ehci_hcd EHCI Host Controller",
-        "sysfs_id": "/devices/pci0000:00/0000:00:1d.7/usb1/1-0:1.0",
+        "serial": "0000:00:1a.0",
+        "model": "Linux 6.14.10 uhci_hcd UHCI Host Controller",
+        "sysfs_id": "/devices/pci0000:00/0000:00:1a.0/usb1/1-0:1.0",
         "sysfs_bus_id": "1-0:1.0",
         "resources": [
           {
             "type": "baud",
-            "speed": 480000000,
+            "speed": 12000000,
             "bits": 0,
             "stop_bits": 0,
             "parity": 0,
@@ -1812,10 +1812,10 @@
         "driver_modules": [
           "usbcore"
         ],
-        "module_alias": "usb:v1D6Bp0002d0614dc09dsc00dp00ic09isc00ip00in00"
+        "module_alias": "usb:v1D6Bp0001d0614dc09dsc00dp00ic09isc00ip00in00"
       },
       {
-        "index": 51,
+        "index": 52,
         "attached_to": 24,
         "class_list": [
           "usb",
@@ -1903,7 +1903,7 @@
       },
       {
         "index": 53,
-        "attached_to": 28,
+        "attached_to": 32,
         "class_list": [
           "usb",
           "hub"
@@ -1924,27 +1924,27 @@
         },
         "vendor": {
           "hex": "1d6b",
-          "name": "Linux 6.14.10 uhci_hcd",
+          "name": "Linux 6.14.10 ehci_hcd",
           "value": 7531
         },
         "device": {
-          "hex": "0001",
-          "name": "UHCI Host Controller",
-          "value": 1
+          "hex": "0002",
+          "name": "EHCI Host Controller",
+          "value": 2
         },
         "revision": {
           "hex": "0000",
           "name": "6.14",
           "value": 0
         },
-        "serial": "0000:00:1a.0",
-        "model": "Linux 6.14.10 uhci_hcd UHCI Host Controller",
-        "sysfs_id": "/devices/pci0000:00/0000:00:1a.0/usb2/2-0:1.0",
+        "serial": "0000:00:1a.7",
+        "model": "Linux 6.14.10 ehci_hcd EHCI Host Controller",
+        "sysfs_id": "/devices/pci0000:00/0000:00:1a.7/usb2/2-0:1.0",
         "sysfs_bus_id": "2-0:1.0",
         "resources": [
           {
             "type": "baud",
-            "speed": 12000000,
+            "speed": 480000000,
             "bits": 0,
             "stop_bits": 0,
             "parity": 0,
@@ -1986,7 +1986,7 @@
         "driver_modules": [
           "usbcore"
         ],
-        "module_alias": "usb:v1D6Bp0001d0614dc09dsc00dp00ic09isc00ip00in00"
+        "module_alias": "usb:v1D6Bp0002d0614dc09dsc00dp00ic09isc00ip00in00"
       }
     ],
     "memory": [
@@ -2011,7 +2011,7 @@
           {
             "type": "mem",
             "base": 0,
-            "range": 4108992512,
+            "range": 4108996608,
             "enabled": true,
             "access": "read_write",
             "prefetch": "unknown"
@@ -2173,8 +2173,8 @@
     ],
     "mouse": [
       {
-        "index": 52,
-        "attached_to": 50,
+        "index": 51,
+        "attached_to": 48,
         "class_list": [
           "mouse",
           "usb"
@@ -2212,8 +2212,8 @@
         "compat_vendor": "Unknown",
         "compat_device": "Generic USB Mouse",
         "model": "QEMU USB Tablet",
-        "sysfs_id": "/devices/pci0000:00/0000:00:1d.7/usb1/1-1/1-1:1.0",
-        "sysfs_bus_id": "1-1:1.0",
+        "sysfs_id": "/devices/pci0000:00/0000:00:1d.7/usb4/4-1/4-1:1.0",
+        "sysfs_bus_id": "4-1:1.0",
         "unix_device_name": "/dev/input/mice",
         "unix_device_number": {
           "type": 99,
@@ -2349,29 +2349,6 @@
     "network_interface": [
       {
         "index": 54,
-        "attached_to": 0,
-        "class_list": [
-          "network_interface"
-        ],
-        "base_class": {
-          "hex": "0107",
-          "name": "Network Interface",
-          "value": 263
-        },
-        "sub_class": {
-          "hex": "0000",
-          "name": "Loopback",
-          "value": 0
-        },
-        "model": "Loopback network interface",
-        "sysfs_id": "/class/net/lo",
-        "unix_device_name": "lo",
-        "unix_device_names": [
-          "lo"
-        ]
-      },
-      {
-        "index": 55,
         "attached_to": 38,
         "class_list": [
           "network_interface"
@@ -2410,6 +2387,29 @@
         ],
         "driver_modules": [
           "virtio_net"
+        ]
+      },
+      {
+        "index": 55,
+        "attached_to": 0,
+        "class_list": [
+          "network_interface"
+        ],
+        "base_class": {
+          "hex": "0107",
+          "name": "Network Interface",
+          "value": 263
+        },
+        "sub_class": {
+          "hex": "0000",
+          "name": "Loopback",
+          "value": 0
+        },
+        "model": "Loopback network interface",
+        "sysfs_id": "/class/net/lo",
+        "unix_device_name": "lo",
+        "unix_device_names": [
+          "lo"
         ]
       }
     ],
@@ -2936,7 +2936,7 @@
           },
           {
             "type": "irq",
-            "base": 41,
+            "base": 28,
             "triggered": 0,
             "enabled": true
           },
@@ -2954,7 +2954,7 @@
           "command": 1287,
           "header_type": 0,
           "secondary_bus": 0,
-          "irq": 41,
+          "irq": 28,
           "prog_if": 1
         },
         "driver": "ahci",
