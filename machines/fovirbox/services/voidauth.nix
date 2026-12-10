@@ -1,6 +1,6 @@
 { ... }: {
   virtualisation.oci-containers.containers."voidauth" = {
-    image = "voidauth/voidauth:latest";
+    image = "ghcr.io/voidauth/voidauth:latest";
     environment = import ../values/voidauth-env.nix;
     volumes = [
       "voidauth_config:/app/config"
