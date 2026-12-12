@@ -18,6 +18,7 @@
     ./nixvim
     ./opencode.nix
     ./podman-compose.nix
+    ./runner.nix
     ./usbutils.nix
     ./wakatime.nix
     ./zellij.nix
