@@ -22,9 +22,9 @@
   opts = {
     autoread = true;
     # Configure tab behaviours.
-    tabstop = 4;
-    shiftwidth = 4;
-    softtabstop = 4;
+    tabstop = 8;
+    shiftwidth = 8;
+    softtabstop = 8;
     expandtab = true;
     # Show line number and relative line number.
     number = true;
