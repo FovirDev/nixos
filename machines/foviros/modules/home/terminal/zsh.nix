@@ -317,6 +317,9 @@ in
     oh-my-zsh = {
       enable = true;
 
+      extraConfig = ''
+        DISABLE_MAGIC_FUNCTIONS="true"
+      '';
       plugins = [
         "bgnotify"
         "git"
