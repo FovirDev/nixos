@@ -71,6 +71,14 @@
             "application/zip" = archiver;
           };
         };
+      portal = {
+        config = {
+          common = {
+            "org.freedesktop.impl.portal.FileChooser" = "gtk";
+          };
+        };
+        enable = true;
+      };
     };
   };
 }
