@@ -10,11 +10,13 @@
     ./bentopdf.nix
     ./bird-lg.nix
     ./caddy.nix
+    ./cloudflared.nix
     ./dn42.nix
     ./ensure-path.nix
     ./flapalerted.nix
     ./gotify-fail2ban.nix
     ./gotify.nix
+    ./knot.nix
     ./liwan.nix
     ./mytrix.nix
     ./openlist.nix
