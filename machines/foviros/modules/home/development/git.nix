@@ -1,7 +1,10 @@
 { ... }: {
-  home.file.".gitignore".text = ''
-    fovir-*
-  '';
+  home.file = {
+    ".gitignore".text = ''
+      fovir-*
+    '';
+    ".config/git/allowed_signers".text = import ../../../values/allowed_signers.nix;
+  };
 
   programs = {
     git = {
@@ -12,6 +15,10 @@
         core.excludesFile = "~/.gitignore";
         diff.algorithm = "histogram";
         format.signoff = true;
+        gpg = {
+          ssh.allowedSignersFile = "~/.config/git/allowed_signers";
+          format = "ssh";
+        };
         init.defaultBranch = "main";
         pull.rebase = true;
         push = {
