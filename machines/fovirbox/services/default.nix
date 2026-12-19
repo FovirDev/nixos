@@ -18,6 +18,7 @@
     ./liwan.nix
     ./mytrix.nix
     ./openlist.nix
+    ./pds.nix
     ./radicale.nix
     ./restic.nix
     ./rsshub.nix
