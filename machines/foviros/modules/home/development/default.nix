@@ -5,6 +5,7 @@
     # ./sui.nix
     # ./vscodium.nix
     ./android.nix
+    ./cloudflared.nix
     ./dconf.nix
     ./delta.nix
     ./formatters.nix
