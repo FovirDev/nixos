@@ -1,6 +1,6 @@
 { ... }: {
   virtualisation.oci-containers.containers."knot" = {
-    image = "atcr.io/tangled.org/knot:2";
+    image = "atcr.io/tangled.org/knot:latest";
     environment = import ../values/knot-env.nix;
     ports = [
       "2222:2222"
