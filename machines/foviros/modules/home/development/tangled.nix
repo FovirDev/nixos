@@ -1,0 +1,3 @@
+{ ... }: {
+  programs.tangled.enable = true;
+}

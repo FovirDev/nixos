@@ -20,6 +20,7 @@
     ./opencode.nix
     ./podman-compose.nix
     ./runner.nix
+    ./tangled.nix
     ./usbutils.nix
     ./wakatime.nix
     ./zellij.nix
