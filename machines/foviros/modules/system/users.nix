@@ -23,7 +23,6 @@
         ../../../../modules/optional/mutable-files.nix
         ../home
         inputs.hermes-agent.homeManagerModules.default
-        inputs.tangled.homeManagerModules.cli
       ];
     };
   };

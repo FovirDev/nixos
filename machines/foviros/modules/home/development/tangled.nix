@@ -1,3 +1,3 @@
-{ ... }: {
-  programs.tangled.enable = true;
+{ pkgs, ... }: {
+  home.packages = with pkgs.unstable; [ tangled-cli ];
 }
